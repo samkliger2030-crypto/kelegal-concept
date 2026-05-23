@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kliger Ettedgui Avocats | KE Legal - Premium Boutique Law</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme {
+                extend: {
+                    fontFamily {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        luxury: {
+                            900: '#0B0F19', // Deep Midnight Blue
+                            800: '#111827',
+                            700: '#1F2937',
+                            gold: '#C5A880', // Matte Gold Accent
+                            goldHover: '#B3966E',
+                            canvas: '#FAFAFA'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-nav {
+            background: rgba(11, 15, 25, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-luxury-canvas text-luxury-900 font-sans antialiased">
+
+    <header class="fixed top-0 left-0 w-full z-50 glass-nav border-b border-white/5 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="flex flex-col group">
+                <span class="font-serif text-xl tracking-widest text-white font-bold group-hover:text-luxury-gold transition-colors">KLIGER ETTEDGUI</span>
+                <span class="text-[10px] tracking-[0.3em] text-luxury-gold uppercase font-semibold">AVOCATS &bull; ATTORNEYS</span>
+            </a>
+
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium tracking-wide text-gray-300">
+                <a href="#about" class="hover:text-luxury-gold transition-colors">The Firm</a>
+                <a href="#practices" class="hover:text-luxury-gold transition-colors">Practice Areas</a>
+                <a href="#track-record" class="hover:text-luxury-gold transition-colors">Track Record</a>
+                <a href="#contact" class="hover:text-luxury-gold transition-colors">Contact</a>
+            </nav>
+
+            <div class="flex items-center space-x-6">
+                <button onclick="toggleLang()" id="langBtn" class="text-xs tracking-wider border border-white/20 text-white px-2 py-1 rounded hover:bg-white/10 transition-all font-semibold">
+                    FR
+                </button>
+                <a href="#contact" class="hidden sm:inline-block bg-luxury-gold text-luxury-900 text-xs uppercase font-semibold tracking-widest px-5 py-3 hover:bg-luxury-goldHover transition-all rounded-sm shadow-lg shadow-luxury-gold/10">
+                    Book Consultation
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="relative bg-luxury-900 min-h-screen flex items-center justify-center pt-20 overflow-hidden">
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <div class="absolute top-1/4 left-1/4 w-96 h-96 border border-white rounded-full filter blur-xl"></div>
+            <div class="absolute bottom-1/3 right-1/4 w-80 h-80 border border-luxury-gold rounded-full filter blur-3xl"></div>
+        </div>
+
+        <div class="max-w-5xl mx-auto px-6 text-center z-10 py-12">
+            <span class="text-luxury-gold text-xs font-semibold tracking-[0.4em] uppercase block mb-6" data-en="WESTMOUNT, MONTRÉAL" data-fr="WESTMOUNT, MONTRÉAL">WESTMOUNT, MONTRÉAL</span>
+            <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl text-white font-medium leading-[1.15] mb-8" id="heroTitle">
+                Exceptional Council.<br><span class="italic text-luxury-gold font-normal">Uncompromising Strategy.</span>
+            </h1>
+            <p class="text-gray-400 max-w-xl mx-auto text-base sm:text-lg font-light leading-relaxed mb-12" id="heroSub">
+                A premium boutique law firm specialized in high-stakes civil litigation, commercial disputes, and proactive business counsel.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="#practices" class="w-full sm:w-auto bg-luxury-gold text-luxury-900 font-semibold text-xs tracking-widest uppercase px-8 py-4 hover:bg-luxury-goldHover transition-all" id="heroCTA1">
+                    Explore Expertise
+                </a>
+                <a href="#about" class="w-full sm:w-auto border border-white/20 text-white font-semibold text-xs tracking-widest uppercase px-8 py-4 hover:bg-white/5 transition-all" id="heroCTA2">
+                    Our Distinction
+                </a>
+            </div>
+        </div>
+
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 text-center animate-bounce">
+            <span class="text-[10px] tracking-widest text-white/40 uppercase block mb-2">Scroll</span>
+            <div class="w-[1px] h-8 bg-white/30 mx-auto"></div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-5">
+            <span class="text-luxury-gold text-xs font-semibold tracking-widest uppercase block mb-3">ABOUT THE FIRM</span>
+            <h2 class="font-serif text-3xl sm:text-4xl text-luxury-900 font-bold leading-tight" id="aboutTitle">
+                Consistently Exceeding Expectations Across All Courts.
+            </h2>
+        </div>
+        <div class="lg:col-span-7 space-y-6 text-gray-600 font-light text-base leading-relaxed border-l border-luxury-gold/30 lg:pl-12">
+            <p id="aboutP1">
+                Kliger Ettedgui Avocats operates on a simple principle: combine the agility and sharp precision of a elite boutique practice with the structural power of seasoned courtroom veterans. 
+            </p>
+            <p id="aboutP2">
+                Our attorneys have successfully protected corporate and individual clients before the <strong>Supreme Court of Canada</strong>, the <strong>Quebec Court of Appeal</strong>, and various specialized federal and provincial tribunals. We don't just process matters—we design strategies.
+            </p>
+        </div>
+    </section>
+
+    <section id="practices" class="bg-gray-100 py-24">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-luxury-gold text-xs font-semibold tracking-widest uppercase block mb-3">CORE AREAS</span>
+                <h2 class="font-serif text-3xl sm:text-4xl text-luxury-900 font-bold" id="practiceTitle">Core Practice Pillars</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <div class="bg-white p-8 border border-gray-200 hover:border-luxury-gold transition-all duration-300 shadow-sm flex flex-col justify-between group">
+                    <div>
+                        <div class="w-12 h-12 bg-luxury-900 text-luxury-gold flex items-center justify-center mb-6 group-hover:bg-luxury-gold group-hover:text-luxury-900 transition-colors duration-300">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"></path></svg>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold mb-3 text-luxury-900" id="p1Title">Civil & Commercial Litigation</h3>
+                        <p class="text-gray-500 text-sm font-light leading-relaxed" id="p1Desc">Contractual disputes, corporate liability, shareholder standoffs, defamation, and multi-jurisdictional recovery conflicts.</p>
+                    </div>
+                    <a href="#contact" class="text-xs font-semibold tracking-widest uppercase text-luxury-gold mt-8 inline-flex items-center group-hover:text-luxury-900 transition-colors">
+                        Consult Practice &rarr;
+                    </a>
+                </div>
+
+                <div class="bg-white p-8 border border-gray-200 hover:border-luxury-gold transition-all duration-300 shadow-sm flex flex-col justify-between group">
+                    <div>
+                        <div class="w-12 h-12 bg-luxury-900 text-luxury-gold flex items-center justify-center mb-6 group-hover:bg-luxury-gold group-hover:text-luxury-900 transition-colors duration-300">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold mb-3 text-luxury-900" id="p2Title">Business & Corporate Law</h3>
+                        <p class="text-gray-500 text-sm font-light leading-relaxed" id="p2Desc">Federal and provincial incorporation, contract drafting, ongoing transactional architecture, restructuring, and legal opinions.</p>
+                    </div>
+                    <a href="#contact" class="text-xs font-semibold tracking-widest uppercase text-luxury-gold mt-8 inline-flex items-center group-hover:text-luxury-900 transition-colors">
+                        Consult Practice &rarr;
+                    </a>
+                </div>
+
+                <div class="bg-white p-8 border border-gray-200 hover:border-luxury-gold transition-all duration-300 shadow-sm flex flex-col justify-between group">
+                    <div>
+                        <div class="w-12 h-12 bg-luxury-900 text-luxury-gold flex items-center justify-center mb-6 group-hover:bg-luxury-gold group-hover:text-luxury-900 transition-colors duration-300">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold mb-3 text-luxury-900" id="p3Title">Real Estate & Construction</h3>
+                        <p class="text-gray-500 text-sm font-light leading-relaxed" id="p3Desc">Commercial leasing negotiation, transaction management, real estate acquisitions, sales structures, and construction dispute resolution.</p>
+                    </div>
+                    <a href="#contact" class="text-xs font-semibold tracking-widest uppercase text-luxury-gold mt-8 inline-flex items-center group-hover:text-luxury-900 transition-colors">
+                        Consult Practice &rarr;
+                    </a>
+                </div>
+
+                <div class="bg-white p-8 border border-gray-200 hover:border-luxury-gold transition-all duration-300 shadow-sm flex flex-col justify-between group">
+                    <div>
+                        <div class="w-12 h-12 bg-luxury-900 text-luxury-gold flex items-center justify-center mb-6 group-hover:bg-luxury-gold group-hover:text-luxury-900 transition-colors duration-300">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold mb-3 text-luxury-900" id="p4Title">Intellectual Property</h3>
+                        <p class="text-gray-500 text-sm font-light leading-relaxed" id="p4Desc">Trademark evaluations, domestic & global brand registrations, copyright frameworks, licensing agreements, and structural enforcement.</p>
+                    </div>
+                    <a href="#contact" class="text-xs font-semibold tracking-widest uppercase text-luxury-gold mt-8 inline-flex items-center group-hover:text-luxury-900 transition-colors">
+                        Consult Practice &rarr;
+                    </a>
+                </div>
+
+                <div class="bg-white p-8 border border-gray-200 hover:border-luxury-gold transition-all duration-300 shadow-sm flex flex-col justify-between group">
+                    <div>
+                        <div class="w-12 h-12 bg-luxury-900 text-luxury-gold flex items-center justify-center mb-6 group-hover:bg-luxury-gold group-hover:text-luxury-900 transition-colors duration-300">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold mb-3 text-luxury-900" id="p5Title">Wills, Estates & Trusts</h3>
+                        <p class="text-gray-500 text-sm font-light leading-relaxed" id="p5Desc">Strategic estate planning, custom trust initialization, complex liquidation representation, and contentious inheritance disputes.</p>
+                    </div>
+                    <a href="#contact" class="text-xs font-semibold tracking-widest uppercase text-luxury-gold mt-8 inline-flex items-center group-hover:text-luxury-900 transition-colors">
+                        Consult Practice &rarr;
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="track-record" class="bg-luxury-900 text-white py-24">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+            <div class="space-y-2">
+                <div class="font-serif text-5xl text-luxury-gold font-bold">SCC</div>
+                <div class="text-xs tracking-[0.2em] uppercase font-medium text-gray-400" id="m1">Supreme Court Counsel</div>
+            </div>
+            <div class="space-y-2 border-y md:border-y-0 md:border-x border-white/10 py-8 md:py-0">
+                <div class="font-serif text-5xl text-luxury-gold font-bold">QCA</div>
+                <div class="text-xs tracking-[0.2em] uppercase font-medium text-gray-400" id="m2">Quebec Court of Appeal</div>
+            </div>
+            <div class="space-y-2">
+                <div class="font-serif text-5xl text-luxury-gold font-bold">100%</div>
+                <div class="text-xs tracking-[0.2em] uppercase font-medium text-gray-400" id="m3">Boutique Dedication</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-16">
+        <div class="lg:col-span-5 space-y-6">
+            <span class="text-luxury-gold text-xs font-semibold tracking-widest uppercase block">CONTACT US</span>
+            <h2 class="font-serif text-3xl sm:text-4xl text-luxury-900 font-bold" id="contactTitle">Initiate a Consultation</h2>
+            <p class="text-gray-500 font-light leading-relaxed" id="contactDesc">
+                Speak directly with a senior attorney to analyze your legal framework or current civil challenge.
+            </p>
+            <div class="space-y-4 pt-6 text-sm text-gray-700">
+                <div class="flex items-center space-x-3">
+                    <svg class="w-4 h-4 text-luxury-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    <span>1310 Greene Ave., Westmount, QC H3Z 2B2</span>
+                </div>
+                <div class="flex items-center space-x-3">
+                    <svg class="w-4 h-4 text-luxury-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                    <span class="font-medium">514-316-3600</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="lg:col-span-7 bg-white p-8 md:p-10 border border-gray-100 shadow-xl rounded-sm">
+            <form class="space-y-6">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider font-semibold text-gray-500 mb-2" id="fLabel1">Full Name</label>
+                        <input type="text" class="w-full border-b border-gray-300 focus:border-luxury-gold outline-none py-2 text-sm font-light transition-colors bg-transparent">
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider font-semibold text-gray-500 mb-2" id="fLabel2">Email Address</label>
+                        <input type="email" class="w-full border-b border-gray-300 focus:border-luxury-gold outline-none py-2 text-sm font-light transition-colors bg-transparent">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs uppercase tracking-wider font-semibold text-gray-500 mb-2" id="fLabel3">Subject / Area of Concern</label>
+                    <input type="text" class="w-full border-b border-gray-300 focus:border-luxury-gold outline-none py-2 text-sm font-light transition-colors bg-transparent">
+                </div>
+                <div>
+                    <label class="block text-xs uppercase tracking-wider font-semibold text-gray-500 mb-2" id="fLabel4">Brief Overview of Matter</label>
+                    <textarea rows="4" class="w-full border border-gray-200 focus:border-luxury-gold outline-none p-3 text-sm font-light transition-colors bg-transparent resize-none"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-luxury-900 text-white font-semibold text-xs tracking-widest uppercase py-4 hover:bg-luxury-700 transition-all shadow-md" id="fSubmit">
+                    Send Secure Message
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-luxury-900 text-gray-400 text-xs py-12 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-6">
+            <div>
+                &copy; 2026 Kliger Ettedgui Avocats Inc. All rights reserved.
+            </div>
+            <div class="flex space-x-6 text-gray-500">
+                <a href="#" class="hover:text-white transition-colors" id="foot1">Disclaimer</a>
+                <a href="#" class="hover:text-white transition-colors" id="foot2">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        let currentLang = 'EN';
+        
+        const data = {
+            EN: {
+                heroTitle: 'Exceptional Council.<br><span class="italic text-luxury-gold font-normal">Uncompromising Strategy.</span>',
+                heroSub: 'A premium boutique law firm specialized in high-stakes civil litigation, commercial disputes, and proactive business counsel.',
+                heroCTA1: 'Explore Expertise', heroCTA2: 'Our Distinction',
+                aboutTitle: 'Consistently Exceeding Expectations Across All Courts.',
+                aboutP1: 'Kliger Ettedgui Avocats operates on a simple principle: combine the agility and sharp precision of a elite boutique practice with the structural power of seasoned courtroom veterans.',
+                aboutP2: 'Our attorneys have successfully protected corporate and individual clients before the Supreme Court of Canada, the Quebec Court of Appeal, and various specialized federal and provincial tribunals.',
+                practiceTitle: 'Core Practice Pillars',
+                p1Title: 'Civil & Commercial Litigation', p1Desc: 'Contractual disputes, corporate liability, shareholder standoffs, defamation, and multi-jurisdictional recovery conflicts.',
+                p2Title: 'Business & Corporate Law', p2Desc: 'Federal and provincial incorporation, contract drafting, ongoing transactional architecture, restructuring, and legal opinions.',
+                p3Title: 'Real Estate & Construction', p3Desc: 'Commercial leasing negotiation, transaction management, real estate acquisitions, sales structures, and construction dispute resolution.',
+                p4Title: 'Intellectual Property', p4Desc: 'Trademark evaluations, domestic & global brand registrations, copyright frameworks, licensing agreements, and structural enforcement.',
+                p5Title: 'Wills, Estates & Trusts', p5Desc: 'Strategic estate planning, custom trust initialization, complex liquidation representation, and contentious inheritance disputes.',
+                m1: 'Supreme Court Counsel', m2: 'Quebec Court of Appeal', m3: 'Boutique Dedication',
+                contactTitle: 'Initiate a Consultation', contactDesc: 'Speak directly with a senior attorney to analyze your legal framework or current civil challenge.',
+                fLabel1: 'Full Name', fLabel2: 'Email Address', fLabel3: 'Subject / Area of Concern', fLabel4: 'Brief Overview of Matter', fSubmit: 'Send Secure Message',
+                foot1: 'Disclaimer', foot2: 'Privacy Policy'
+            },
+            FR: {
+                heroTitle: 'Conseil Exceptionnel.<br><span class="italic text-luxury-gold font-normal">Stratégie Sans Compromis.</span>',
+                heroSub: 'Un cabinet d\'avocats boutique de premier plan spécialisé dans les litiges civils complexes, les différends commerciaux et le droit des affaires.',
+                heroCTA1: 'Explorer l\'Expertise', heroCTA2: 'Notre Distinction',
+                aboutTitle: 'Dépasser systématiquement les attentes devant toutes les instances.',
+                aboutP1: 'Kliger Ettedgui Avocats repose sur un principe simple : allier l\'agilité et la précision chirurgicale d\'un cabinet boutique d\'élite à l\'expérience éprouvée des grands tribunaux.',
+                aboutP2: 'Nos avocats ont défendu avec succès des intérêts corporatifs et personnels devant la Cour suprême du Canada, la Cour d\'appel du Québec, et diverses instances arbitrales.',
+                practiceTitle: 'Nos Champs d\'Expertise',
+                p1Title: 'Litiges Civils & Commerciaux', p1Desc: 'Différends contractuels, responsabilité d\'entreprise, conflits d\'actionnaires, diffamation et recouvrements multi-juridictionnels.',
+                p2Title: 'Droit des Affaires & Sociétés', p2Desc: 'Constitution en société (fédérale/provinciale), rédaction de contrats, structures transactionnelles, restructurations et opinions juridiques.',
+                p3Title: 'Immobilier & Construction', p3Desc: 'Négociation de baux commerciaux, gestion de transactions, acquisitions et ventes immobilières, et litiges de construction.',
+                p4Title: 'Propriété Intellectuelle', p4Desc: 'Évaluation et enregistrement de marques de commerce au Canada et à l\'international, droits d\'auteur et stratégies de protection.',
+                p5Title: 'Testaments, Successions & Fiducies', p5Desc: 'Planification successorale stratégique, constitution de fiducies sur mesure, liquidation de successions complexes et litiges d\'héritage.',
+                m1: 'Conseil Cour Suprême', m2: 'Cour d\'Appel du Québec', m3: 'Dédicace Boutique',
+                contactTitle: 'Initier une Consultation', contactDesc: 'Communiquez directement avec un avocat principal pour évaluer votre dossier ou votre défi juridique actuel.',
+                fLabel1: 'Nom Complet', fLabel2: 'Adresse Courriel', fLabel3: 'Sujet / Champ d\'Intérêt', fLabel4: 'Bref Aperçu de l\'Affaire', fSubmit: 'Envoyer le Message Sécurisé',
+                foot1: 'Avis Juridique', foot2: 'Confidentialité'
+            }
+        };
+
+        function toggleLang() {
+            currentLang = currentLang === 'EN' ? 'FR' : 'EN';
+            document.getElementById('langBtn').innerText = currentLang === 'EN' ? 'FR' : 'EN';
+            
+            // Apply language updates
+            for (let key in data[currentLang]) {
+                const el = document.getElementById(key);
+                if (el) el.innerHTML = data[currentLang][key];
+            }
+        }
+    </script>
+</body>
+</html>
